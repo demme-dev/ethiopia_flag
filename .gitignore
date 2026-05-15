@@ -1,0 +1,7 @@
+*.exe
+*.zip
+freeglut-build/
+freeglut-3.2.2/
+.vscode/
+InstallationLog.txt
+graphics.gitignore
